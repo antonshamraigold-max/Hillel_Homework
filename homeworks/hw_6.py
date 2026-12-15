@@ -1,0 +1,5 @@
+number = int(input("Введить 4х значне число: "))
+print("1 цифра: ", number // 1000)
+print("2 цифра: ", (number // 100) % 10)
+print("3 цифра: ", (number // 10) % 10)
+print("4 цифра: ", number % 10)
